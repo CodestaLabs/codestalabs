@@ -1,16 +1,21 @@
-## Hi there 👋
+# CodestaLabs
 
-<!--
-**CodestaLabs/codestalabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Modern web development, AI-powered solutions, and scalable software.
 
-Here are some ideas to get you started:
+## 🚀 What we do
+- Custom web applications
+- AI chatbot integrations
+- Admin dashboards & internal tools
+- Scalable backend systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+- JavaScript / TypeScript
+- React / Next.js
+- Node.js
+- PostgreSQL
+- REST APIs & AI integrations
+
+## 🌍 Focus
+We help startups and businesses build clean, fast, and reliable digital products.
+
+📩 Contact: codestalabs@gmail.com
